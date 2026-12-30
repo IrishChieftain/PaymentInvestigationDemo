@@ -4,9 +4,18 @@ A small C# / .NET 10 console application accompanying **What Exactly Is an AI Ag
 
 The agent investigates a synthetic payment using two read-only C# tools. The point is to see the interaction between the application, agent, model and tools. It does not contact a payment provider or modify any payment.
 
-## 1. Create and open the project
+## 1. Getting started
 
-The downloaded project is ready to open. Extract the archive into your development folder, for example `D:\Development\Repos`. In Visual Studio 2026, open `PaymentInvestigationDemo.csproj` using File > Open > Project/Solution.
+Clone the repository:
+
+```powershell
+git clone https://github.com/IrishChieftain/PaymentInvestigationDemo.git
+cd PaymentInvestigationDemo
+```
+
+Alternatively, download the ZIP archive from GitHub and extract it into your development folder, for example `D:\Development\Repos`.
+
+In Visual Studio 2026, open `PaymentInvestigationDemo.slnx` using File > Open > Project/Solution.
 
 It is equivalent to creating a new **Console App (C#)** project named `PaymentInvestigationDemo`, targeting .NET 10, and adding the three C# files. The project uses an explicit `Program.Main()`, a namespace, nullable reference types and disabled implicit usings. No additional NuGet packages are required.
 
@@ -119,3 +128,7 @@ The console demo implements model-directed tool selection directly in C# using t
 ## Scope
 
 This is a teaching example built around synthetic capture IDs. It illustrates the agent loop and the difference between application-controlled and model-directed decisions. It has no write tools and does not prove an actual duplicate charge. A production application would need to validate the findings against real transaction evidence.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
