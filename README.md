@@ -1,6 +1,6 @@
 # Payment Investigation Demo
 
-A small C# / .NET 10 console application accompanying **What Exactly Is an AI Agent in .NET?**
+A small C# / .NET 10 console application accompanying **[What Exactly Is an AI Agent in .NET?](https://www.anthonygrace.com/what-exactly-is-an-ai-agent-in-net/)**
 
 The agent investigates a synthetic payment using two read-only C# tools. The point is to see the interaction between the application, agent, model and tools. It does not contact a payment provider or modify any payment.
 
